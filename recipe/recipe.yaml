@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bioio-lif
-  version: "3.2.0"
+  version: "3.2.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bioio_lif-${{ version }}.tar.gz
-  sha256: 0e4164071003e500f63df22f12a7bbab8192c8470c1601ae228a014dff1eee85
+  sha256: d225c965b8fa5bac34a800a1ca5b11b0a19a212eff2179f26fa644de422add56
 
 build:
   number: 0
